@@ -77,6 +77,11 @@ python desktop/make_icon.py
     └── make_icon.py        # 图标生成脚本
 ```
 
+## 贡献者（Contributors）
+
+- **一级欧**（[@sfyz483088805-a11y](https://github.com/sfyz483088805-a11y)）：项目发起、需求定义、电化学测试场景把关与实测反馈
+- **Gemini（Google Antigravity）**（[@gemini-code-assist](https://github.com/gemini-code-assist)）：架构设计、单文件前端实现、CHI 760E 宏语法校验、Windows 桌面封装与自动化测试
+
 ## 作者与许可
 
 - **作者署名**：一级欧，gemini
