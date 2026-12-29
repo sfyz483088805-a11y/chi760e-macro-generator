@@ -1,0 +1,8 @@
+*.exe
+*.pdf
+desktop/packages/
+desktop/wv2_restore/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
